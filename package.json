@@ -1,5 +1,5 @@
 {
-  "name": "blessed_sketch_001",
+  "name": "opentui-uno",
   "version": "0.0.0",
   "description": "OpenTUI sketch migrated from blessed",
   "main": "index.js",
@@ -17,7 +17,7 @@
   },
   "repository": {
     "type": "git",
-    "url": ""
+    "url": "git+https://github.com/fitsum/opentui-uno.git"
   },
   "keywords": [
     "fitsum",
@@ -31,7 +31,7 @@
   "author": "@fitsum",
   "license": "ISC",
   "bugs": {
-    "url": ""
+    "url": "https://github.com/fitsum/opentui-uno/issues"
   },
   "devDependencies": {
     "eslint": "^10.16.0",
